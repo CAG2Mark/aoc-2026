@@ -28,7 +28,7 @@ setup_only = args.setup_only
 norun = args.no_run
 use_example = args.use_example
 
-session = open("session", "r").read().strip()
+session = str(os.getenv("session"))
 cookies = {"session": session}
 
 headers = {
