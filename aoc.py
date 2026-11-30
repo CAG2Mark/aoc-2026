@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-YEAR = 2025
+YEAR = 2026
 
 parser = argparse.ArgumentParser(
                     prog='aoc-run')
