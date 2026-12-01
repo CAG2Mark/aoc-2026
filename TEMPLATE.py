@@ -1,4 +1,2 @@
-from typing import List
-
-def solve(inp: List[str]):
+def solve(inp: list[str]):
   return None
