@@ -1,5 +1,4 @@
 import math
-from functools import cache
 
 def solve(inp: list[str]):
   seed = inp[0].split()[1]
@@ -19,8 +18,6 @@ def solve(inp: list[str]):
 
   # very unclean lol
   def get_str_at(start, length, rev):
-    if start < 100:
-      return naive(start, length, rev)
     # solve n(n+1)/2 > start - L
     # n(n+1) >= (c * 2)
     # n^2 + n - (c * 2)
